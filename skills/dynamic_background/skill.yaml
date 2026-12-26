@@ -1,0 +1,5 @@
+name: "dynamic_background"
+title: "Dynamic Background"
+description: "Turn a still image into a seamlessly looping dynamic background without changing its size, scene, clarity or content, and verify the loop seam by measurement. Use for screensaver-style backgrounds, cinemagraphs and fixing visible loop jumps."
+category: "Media"
+include_in_prompt: true

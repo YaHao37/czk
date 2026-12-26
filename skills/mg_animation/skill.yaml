@@ -1,0 +1,5 @@
+name: "mg_animation"
+title: "MG Animation"
+description: "Produce script-driven science MG explainers (vertical 9:16 1080p, narration/SFX/BGM, no watermark) with storyboard beats, AE ExtendScript discipline and measured H.264 delivery. Use for MG animation production, AE scripting/plugin guidance on Mac, and re-timing or re-exporting AE projects."
+category: "Media"
+include_in_prompt: true
